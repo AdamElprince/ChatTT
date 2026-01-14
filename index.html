@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First AI</title>
+</head>
+<body>
+
+<h2>AI Chat 🤖</h2>
+
+<input id="userInput" placeholder="اكتب هنا">
+<button onclick="talk()">Send</button>
+
+<p id="reply"></p>
+
+<script>
+function talk() {
+  let text = document.getElementById("userInput").value;
+  let reply = "مش فاهمك 😅";
+
+  if (text.includes("سلام")) reply = "وعليكم السلام 👋";
+  else if (text.includes("اسمك")) reply = "أنا AI من صنع آدم 😎";
+  else if (text.includes("عامل ايه")) reply = "فل الفل 🔥";
+
+  document.getElementById("reply").innerText = reply;
+}
+</script>
+
+</body>
+</html>
